@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="laba9.cpp">
+    <ClCompile Include="laba9.c">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
   </ItemGroup>
